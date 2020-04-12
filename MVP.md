@@ -1,4 +1,3 @@
-# MVP
 * The user will be able to add an event/announcement.
 * The event/announcement should have, at least: title, description, categories, date, time, duration, public target, place.
 * The user will be able to see the events/announcements.
