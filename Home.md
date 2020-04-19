@@ -1,1 +1,1 @@
-Welcome to the CovidPinBoard wiki!
+Welcome to the ConfinPinBoard wiki!
